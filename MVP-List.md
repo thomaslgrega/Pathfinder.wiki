@@ -5,7 +5,7 @@ Pathfinder takes a starting node and an ending node and attempts to find the sho
 - Implement a single algorithm and be able to find a path from one node to another
 ## 3. Visualization
 - Implement feature to visualize the search
-- Show the line from the start to end when search is completed
+- Show the path from the start to end when search is completed
 ## 4. Barriers
 - Allow users to place barriers for the pathfinding algorithm to avoid.
 ## 5. Implement multiple algorithms
