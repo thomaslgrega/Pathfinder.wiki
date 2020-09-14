@@ -16,4 +16,3 @@ Pathfinder takes a starting node and an ending node and attempts to find the sho
 Bonuses:
 - Add weighted and unweighted connections between nodes.
 - Add a maze creation feature that will randomly generate a maze. 
-- Make sure the pathfinder can find the shortest path from start node to end node.
